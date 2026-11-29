@@ -1,10 +1,11 @@
 {
-  "md5": "7a85fb755e14594caed5bc72ba1342f4",
+  "md5": "5365769feadb66cb88198f4799b0c1df",
   "servers": {
     "KekeCraft-1.20.1": "1.0.0",
     "DistantHorizons2": "1.5.0",
     "luckyEscalon": "1.0.1",
     "Squidgames555": "1.0.4",
-    "squidpro": "1.0.5"
+    "squidpro": "1.0.5",
+    "squidmrddd": "1.0.0"
   }
 }
